@@ -1,4 +1,3 @@
-### How to collaborate
 1. Request an invitation on famegames.co@gmail.com
 2. You will receive an email invitation, follow the instructions there to join
 3. Great! Now you're a collaborator on the project! Now you can start looking for issues to help with
